@@ -17,7 +17,7 @@
 .header-logo,
 .mobile-logo {
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     min-height: 56px;
 }
 
@@ -55,4 +55,17 @@
     border-radius: 0 !important;
     box-shadow: none !important;
     padding: 0 !important;
+}
+
+/* Margin top for logo on mobile */
+@media (max-width: 991px) {
+    .mt-mobile-logo {
+        margin-top: 18px !important;
+    }
+}
+
+/* If you want to fine-tune only the logo link itself: */
+.header-logo .icon-masking,
+.mobile-logo .icon-masking {
+    margin-top: -10px;
 }
