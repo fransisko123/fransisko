@@ -1,439 +1,474 @@
-<!doctype html>
-<html class="no-js" lang="zxx">
+<!DOCTYPE html>
+<html lang="en" class="no-js">
 <head>
-    <meta charset="utf-8">
-    <meta http-equiv="x-ua-compatible" content="ie=edge">
-    <title>Fransisko Saverio - Portfolio</title>
-    <meta name="author" content="Themeholy">
-    <meta name="description" content="Webteck - Technology & IT Solutions HTML Template">
-    <meta name="keywords" content="Webteck - Technology & IT Solutions HTML Template">
-    <meta name="robots" content="INDEX,FOLLOW">
-    <meta name="viewport" content="width=device-width,initial-scale=1,shrink-to-fit=no">
-    <link rel="apple-touch-icon" sizes="57x57" href="assets/img/favicons/ko.png">
-    <link rel="apple-touch-icon" sizes="60x60" href="assets/img/favicons/ko.png">
-    <link rel="apple-touch-icon" sizes="72x72" href="assets/img/favicons/ko.png">
-    <link rel="apple-touch-icon" sizes="76x76" href="assets/img/favicons/ko.png">
-    <link rel="apple-touch-icon" sizes="114x114" href="assets/img/favicons/ko.png">
-    <link rel="apple-touch-icon" sizes="120x120" href="assets/img/favicons/ko.png">
-    <link rel="apple-touch-icon" sizes="144x144" href="assets/img/favicons/ko.png">
-    <link rel="apple-touch-icon" sizes="152x152" href="assets/img/favicons/ko.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="assets/img/favicons/ko.png">
-    <link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicons/ko.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicons/ko.png">
-    <link rel="icon" type="image/png" sizes="96x96" href="assets/img/favicons/ko.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicons/ko.png">
-    <link rel="manifest" href="assets/img/favicons/manifest.json">
-    <meta name="msapplication-TileColor" content="#ffffff">
-    <meta name="msapplication-TileImage" content="assets/img/favicons/ko.png">
-    <meta name="theme-color" content="#ffffff">
-    <link rel="preconnect" href="https://fonts.googleapis.com/">
-    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,700&amp;family=Roboto:wght@300;400;500;700;900&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
-    <link rel="stylesheet" href="assets/css/fontawesome.min.css">
-    <link rel="stylesheet" href="assets/css/magnific-popup.min.css">
-    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
-    <link rel="stylesheet" href="assets/css/style.css">
-    <link rel="stylesheet" href="overidestyle.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stratum — Web, Mobile &amp; Infrastructure Studio</title>
+  <meta name="description" content="Stratum is a digital studio that designs and engineers websites, mobile apps and the server infrastructure underneath them.">
+  <meta name="theme-color" content="#07060d">
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2307060d'/%3E%3Cpath d='M8 11h16M8 16h16M8 21h16' stroke='%23a58bff' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E">
 </head>
-<body>
-    <div class="cursor"></div>
-    <div class="cursor2"></div>
+<body class="is-loading">
+  <a class="skip-link" href="#main">Skip to content</a>
 
-    <!-- MENU MOBILE -->
-    <div class="th-menu-wrapper">
-        <div class="th-menu-area text-center">
-            <button class="th-menu-toggle"><i class="fal fa-times"></i></button>
-            <div class="mobile-logo">
-                <a class="icon-masking" href="#hero"></a>
-            </div>
-            <div class="th-mobile-menu">
-                <ul>
-                    <li><a href="#hero">Home</a></li>
-                    <li><a href="#about-sec">About Me</a></li>
-                    <li><a href="#skill-sec">Skills</a></li>
-                    <li><a href="#service-sec">Service</a></li>
-                </ul>
-            </div>
-        </div>
+  <!-- Preloader -->
+  <div class="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <span class="loader__label">Stratum / building layers</span>
+      <span class="loader__count"><span data-loader-count>0</span><sup>%</sup></span>
     </div>
+    <div class="loader__bar"><span></span></div>
+  </div>
 
-    <!-- MENU PC -->
-    <header class="th-header header-layout3 onepage-nav">
-        <div class="sticky-wrapper">
-            <div class="menu-area">
-                <div class="container">
-                    <div class="row align-items-center justify-content-between">
-                        <div class="col-auto">
-                            <div class="header-logo mt-mobile-logo">
-                                <a class="icon-masking" href="#hero"></a>
-                            </div>
-                        </div>
-                        <div class="col-auto">
-                            <nav class="main-menu d-none d-lg-inline-block">
-                                <ul>
-                                    <li><a href="#hero">Home</a></li>
-                                    <li><a href="#about-sec">About Me</a></li>
-                                    <li><a href="#skill-sec">Skills</a></li>
-                                    <li><a href="#service-sec">Service</a></li>
-                                </ul>
-                            </nav>
-                            <div class="header-button">
-                                <button type="button" class="th-menu-toggle d-inline-block d-lg-none"><i class="far fa-bars"></i></button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </header>
+  <!-- Cursor -->
+  <div class="cursor" aria-hidden="true"><span class="cursor__label"></span></div>
 
-    <!-- SECTION 1 HOME -->
-    <section id="hero">
-      <div class="th-hero-wrapper hero-3" id="hero">
-        <div class="hero-img">
-            <img src="assets/img/hero/hero_img_1_1.png" alt="Hero Image">
-            <div class="shape-blur"></div>
+  <!-- Header -->
+  <header class="header" data-header>
+    <a href="#top" class="brand" aria-label="Stratum, back to top">
+      <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 10h22M5 16h22M5 22h22"/></svg>
+      <span class="brand__word">Stratum</span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <ul>
+        <li><a href="#about" data-magnetic>About</a></li>
+        <li><a href="#services" data-magnetic>Services</a></li>
+        <li><a href="#work" data-magnetic>Work</a></li>
+        <li><a href="#process" data-magnetic>Process</a></li>
+      </ul>
+    </nav>
+    <a href="#contact" class="pill pill--solid header__cta" data-magnetic>
+      <span class="pill__text" data-text="Start a project">Start a project</span>
+    </a>
+    <button class="burger" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <div class="menu" id="menu" hidden>
+    <nav aria-label="Mobile">
+      <ol class="menu__list">
+        <li><a href="#about"><small>01</small>About</a></li>
+        <li><a href="#services"><small>02</small>Services</a></li>
+        <li><a href="#work"><small>03</small>Work</a></li>
+        <li><a href="#process"><small>04</small>Process</a></li>
+        <li><a href="#contact"><small>05</small>Contact</a></li>
+      </ol>
+    </nav>
+    <p class="menu__foot">hello@stratum.studio</p>
+  </div>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top" aria-labelledby="hero-title" data-theme="dark">
+      <canvas class="hero__sky" aria-hidden="true"></canvas>
+      <div class="hero__aurora" aria-hidden="true">
+        <span class="aurora aurora--a" data-depth="0.15"></span>
+        <span class="aurora aurora--b" data-depth="0.3"></span>
+        <span class="aurora aurora--c" data-depth="0.22"></span>
+      </div>
+
+      <!-- floating objects, each on its own depth plane -->
+      <div class="hero__float" aria-hidden="true">
+        <div class="float float--browser" data-depth="0.6" data-speed="-0.35">
+          <div class="float__chrome"><i></i><i></i><i></i><span>stratum.build</span></div>
+          <div class="float__code">
+            <p><b>const</b> site = <em>await</em> build({</p>
+            <p>&nbsp;&nbsp;stack: <s>'edge'</s>,</p>
+            <p>&nbsp;&nbsp;lighthouse: <u>100</u>,</p>
+            <p>});</p>
+          </div>
         </div>
-        <div class="hero-img-phone">
-            <img src="assets/img/hero/hero_img_1_1.png" alt="Hero Image">
-            <div class="shape-blur"></div>
+        <div class="float float--phone" data-depth="1" data-speed="-0.6">
+          <div class="phone__notch"></div>
+          <div class="phone__ring"></div>
+          <div class="phone__bars"><i></i><i></i><i></i></div>
         </div>
-        <div class="container">
-            <div class="hero-style3">
-                <span class="hero-subtitle">WEB DEVELOPMENT SERVICES</span>
-                <h1 class="hero-title">Hi, I’m a Web Developer</h1>
-                <p class="hero-text">
-                    I design and develop high-quality websites tailored to your business goals.
-                    From concept to launch, I personally help clients build a strong digital presence through clean, modern, and effective web solutions.
-               </p>
-                <div class="btn-group">
-                    <!-- <a href="#about-sec" class="th-btn">ABOUT ME<i class="fa-regular fa-arrow-right ms-2"></i></a> -->
-                    <div class="call-btn">
-                        <a href="https://wa.me/+6288236397535" target="_blank" class="play-btn"><i class="fab fa-whatsapp"></i></a>
-                        <div class="media-body">
-                            <a href="https://wa.me/your_whatsapp_number" class="btn-title">Chat on WhatsApp</a>
-                            <span class="btn-text">Let’s talk about your project</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
+        <div class="float float--node" data-depth="0.4" data-speed="-0.2">
+          <span class="node__led"></span><span class="node__led"></span><span class="node__led"></span>
+          <span class="node__txt">eu-west / 99.99%</span>
         </div>
-        <div class="hero-social">
-            <a href="https://github.com/fransisko123" target="_blank">GitHub</a>
-            <a href="https://www.linkedin.com/in/fransisko-saverio-668525211/" target="_blank">LinkedIn</a>
-            <a href="mailto:fransisko21200saverio@gmail.com" target="_blank">Email</a>
-        </div>
-        <div class="hero-shape1">
-            <img src="assets/img/hero/hero_shape_3_1.png" alt="shape">
+        <div class="float float--orb" data-depth="0.8" data-speed="-0.8"></div>
+        <div class="float float--ring" data-depth="0.25" data-speed="-0.15"></div>
+      </div>
+
+      <div class="hero__content">
+        <p class="eyebrow hero__eyebrow"><span class="dot"></span> Independent digital studio — est. 2014</p>
+        <h1 class="hero__title" id="hero-title">
+          <span class="line"><span class="line__in" data-split>We engineer</span></span>
+          <span class="line"><span class="line__in" data-split><em>digital</em> layers</span></span>
+          <span class="line"><span class="line__in" data-split>that scale.</span></span>
+        </h1>
+        <div class="hero__meta">
+          <p class="hero__intro">Websites, mobile apps and the server infrastructure under them. Designed and built by one senior team, from the first idea to the next million users.</p>
+          <a href="#work" class="round-cta" data-magnetic data-cursor="Scroll">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m0 0-6-6m6 6 6-6"/></svg>
+            <span class="sr-only">See selected work</span>
+          </a>
         </div>
       </div>
-     </section>
 
-    <!-- SECTION 2 ABOUT ME -->
-    <section id="about-sec">
-      <div class="space" id="about-sec">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-xl-6 mb-30 mb-xl-0">
-                    <div class="img-box3">
-                        <div class="img1"><img src="assets/img/normal/about_4_1.png" alt="About"></div>
-                        <div class="shape1"><img src="assets/img/normal/about_2_shape.png" alt="About"></div>
-                    </div>
-                </div>
-                <div class="col-xl-6">
-                    <div class="title-area mb-35">
-                        <span class="sub-title">
-                            <div class="icon-masking me-2">
-                                <span class="mask-icon" data-mask-src="assets/img/theme-img/title_shape_2.svg"></span>
-                                <img src="assets/img/theme-img/title_shape_2.svg" alt="shape">
-                            </div>
-                            About Me
-                        </span>
-                        <h2 class="sec-title">
-                            Helping Global Clients Build Fast & Reliable <span class="text-theme fw-normal">Web Solutions</span>
-                        </h2>
-                    </div>
-                    <p class="mt-n2 mb-25">
-                        I’m a web developer based in Bali, with experience building modern websites and web applications for clients around the world.
-                        I help businesses improve their online presence by delivering custom, fast, and reliable web solutions tailored to each need.
-                    </p>
-                    <div class="checklist style3 mb-40">
-                        <ul>
-                            <li><i class="fa-solid fa-square-check"></i> Custom Website & Web App Development (Laravel, Vue, Nuxt)</li>
-                            <li><i class="fa-solid fa-square-check"></i> WordPress Development & Optimization</li>
-                            <li><i class="fa-solid fa-square-check"></i> VPS Deployment, SEO, and Performance Tuning</li>
-                        </ul>
-                    </div>
-                    <!-- <a href="about.html" class="th-btn">DISCOVER MORE<i class="fa-regular fa-arrow-right ms-2"></i></a> -->
-                </div>
-            </div>
-        </div>
-        <div class="shape-mockup d-none d-lg-block" data-bottom="0%" data-right="0%">
-            <div class="particle-2 small" id="particle-1"></div>
+      <div class="hero__ticker" aria-hidden="true">
+        <div class="marquee" data-marquee>
+          <div class="marquee__track">
+            <span>Next.js</span><i>✦</i><span>React Native</span><i>✦</i><span>Swift</span><i>✦</i><span>Kotlin</span><i>✦</i><span>Kubernetes</span><i>✦</i><span>Terraform</span><i>✦</i><span>AWS</span><i>✦</i><span>Go</span><i>✦</i><span>PostgreSQL</span><i>✦</i><span>Cloudflare</span><i>✦</i>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 3 SKILLS  -->
-    <section id="skill-sec">
-      <div class="overflow-hidden bg-smoke space">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-xl-6">
-                    <div class="title-area mb-35 text-center text-xl-start">
-                        <span class="sub-title">
-                            <div class="icon-masking me-2">
-                                <span class="mask-icon" data-mask-src="assets/img/theme-img/title_shape_2.svg"></span>
-                                <img src="assets/img/theme-img/title_shape_2.svg" alt="shape">
-                            </div>
-                            TECHNICAL SKILLS
-                        </span>
-                        <h2 class="sec-title">
-                            Practical Skills to Build <span class="text-theme fw-normal">Modern Web Solutions</span>
-                        </h2>
-                    </div>
-                    <p class="mt-n2 mb-25 text-center text-xl-start">
-                        I personally use a combination of powerful tools and frameworks to deliver secure, scalable, and user-friendly websites for businesses and startups worldwide.
-                    </p>
-                    <div class="pe-xxl-4">
-                        <div class="skill-feature">
-                            <h3 class="skill-feature_title">Backend</h3>
-                            <div class="progress">
-                                <div class="progress-bar" style="width: 90%;">
-                                    <div class="progress-value">90%</div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="skill-feature">
-                            <h3 class="skill-feature_title">Frontend</h3>
-                            <div class="progress">
-                                <div class="progress-bar" style="width: 70%;">
-                                    <div class="progress-value">70%</div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="skill-feature">
-                            <h3 class="skill-feature_title">WordPress</h3>
-                            <div class="progress">
-                                <div class="progress-bar" style="width: 80%;">
-                                    <div class="progress-value">80%</div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="skill-feature">
-                            <h3 class="skill-feature_title">VPS Deployment</h3>
-                            <div class="progress">
-                                <div class="progress-bar" style="width: 85%;">
-                                    <div class="progress-value">85%</div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-xl-6 mt-40 mt-xl-0">
-                    <div class="video-box1">
-                        <img class="tilt-active" src="assets/img/normal/why_3_1.png" alt="Video">
-                    </div>
-                </div>
-            </div>
+    <!-- ============ ABOUT ============ -->
+    <section class="about" id="about" aria-labelledby="about-title" data-theme="light">
+      <div class="about__head wrap">
+        <p class="eyebrow"><span class="idx">01</span> About the studio</p>
+        <h2 class="sr-only" id="about-title">About Stratum</h2>
+      </div>
+
+      <p class="about__statement wrap" data-word-reveal>
+        We are a team of designers, engineers and operators who believe great products are built in layers. Pixel-perfect interfaces on top. Native apps in your pocket. Infrastructure underneath that never blinks. We craft every layer ourselves, so nothing gets lost between them.
+      </p>
+
+      <div class="about__collage wrap" aria-hidden="true">
+        <figure class="tile tile--a" data-speed="0.12">
+          <div class="tile__art art-grid"></div>
+          <figcaption>Design systems</figcaption>
+        </figure>
+        <figure class="tile tile--b" data-speed="-0.18">
+          <div class="tile__art art-wave"></div>
+          <figcaption>Motion &amp; interaction</figcaption>
+        </figure>
+        <figure class="tile tile--c" data-speed="0.28">
+          <div class="tile__art art-terminal">
+            <code>$ deploy --prod<br><span>✓ 42 services healthy</span><br><span>✓ p95 82ms</span></code>
+          </div>
+          <figcaption>Platform engineering</figcaption>
+        </figure>
+      </div>
+
+      <div class="about__grid wrap">
+        <div class="about__copy">
+          <h3 class="h-split">Small team.<br><em>Senior</em> hands.</h3>
+          <p>No hand-offs to juniors, no black-box subcontractors. The people who scope your project are the people who ship it, and stay on to run it.</p>
+          <p>We work as an extension of your team: shared Slack, weekly demos, open repositories. You always know where things stand.</p>
         </div>
-        <div class="shape-mockup" data-top="0%" data-left="0%">
-            <img src="assets/img/shape/tech_shape_3.png" alt="shape">
-        </div>
-        <div class="shape-mockup" data-bottom="0%" data-right="0%">
-            <img src="assets/img/shape/tech_shape_4.png" alt="shape">
-        </div>
+        <dl class="stats">
+          <div class="stat"><dt>Products shipped</dt><dd><span data-count="140">0</span>+</dd></div>
+          <div class="stat"><dt>Average uptime we run</dt><dd><span data-count="99.98" data-decimals="2">0</span>%</dd></div>
+          <div class="stat"><dt>App store rating, avg.</dt><dd><span data-count="4.8" data-decimals="1">0</span>★</dd></div>
+          <div class="stat"><dt>Years building</dt><dd><span data-count="12">0</span></dd></div>
+        </dl>
       </div>
     </section>
 
-    <!-- SECTION 4 SERVICE  -->
-    <section id="service-sec">
-        <div class="space" id="service-sec">
-            <div class="container">
-                <div class="row justify-content-lg-between justify-content-center align-items-center">
-                    <div class="col-lg-6 col-sm-9 pe-xl-5">
-                        <div class="title-area text-center text-lg-start">
-                            <span class="sub-title">
-                                <div class="icon-masking me-2">
-                                    <span class="mask-icon" data-mask-src="assets/img/theme-img/title_shape_2.svg"></span>
-                                    <img src="assets/img/theme-img/title_shape_2.svg" alt="shape">
-                                </div>
-                                WHAT I DO
-                            </span>
-                            <h2 class="sec-title">I Provide Exclusive Services Personally Tailored for <span class="text-theme fw-normal">Your Business</span></h2>
-                        </div>
-                    </div>
-                </div>
+    <!-- ============ SERVICES ============ -->
+    <section class="services" id="services" aria-labelledby="services-title" data-theme="dark">
+      <header class="services__head wrap">
+        <p class="eyebrow"><span class="idx">02</span> What we do</p>
+        <h2 class="display services__title" id="services-title">
+          <span class="line"><span class="line__in" data-split>Three layers.</span></span>
+          <span class="line"><span class="line__in" data-split><em>One</em> team.</span></span>
+        </h2>
+      </header>
 
-                <div class="row gy-4">
-                    <div class="col-md-6 col-lg-4">
-                        <div class="service-box">
-                            <div class="service-box_img"><img src="assets/img/normal/web-development.jpg" alt="Custom Web App Development"></div>
-                            <div class="service-box_content">
-                                <div class="service-box_icon"><img src="assets/img/icon/service_box_1.svg" alt="Custom Web App Development Icon"></div>
-                                <h3 class="box-title"><a href="service-details.html">Custom Web App Development</a></h3>
-                                <p class="service-box_text">I build tailored web applications to meet your unique business needs and ensure seamless user experiences.</p>
-                                <!-- <a href="service-details.html" class="link-btn">Read More<i class="fas fa-arrow-right ms-2"></i></a> -->
-                                <div class="bg-shape"><img src="assets/img/bg/service_box_bg.png" alt="bg"></div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-lg-4">
-                        <div class="service-box">
-                            <div class="service-box_img"><img src="assets/img/normal/company_profile.jpg" alt="Company Profile Website"></div>
-                            <div class="service-box_content">
-                                <div class="service-box_icon"><img src="assets/img/icon/service_box_2.svg" alt="Company Profile Website Icon"></div>
-                                <h3 class="box-title"><a href="service-details.html">Company Profile Website</a></h3>
-                                <p class="service-box_text">I create professional websites that reflect your company's values and engage your audience effectively.</p>
-                                <!-- <a href="service-details.html" class="link-btn">Read More<i class="fas fa-arrow-right ms-2"></i></a> -->
-                                <div class="bg-shape"><img src="assets/img/bg/service_box_bg.png" alt="bg"></div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-lg-4">
-                        <div class="service-box">
-                            <div class="service-box_img"><img src="assets/img/normal/ecommerce.avif" alt="E-Commerce Development"></div>
-                            <div class="service-box_content">
-                                <div class="service-box_icon"><img src="assets/img/icon/service_box_3.svg" alt="E-Commerce Development Icon"></div>
-                                <h3 class="box-title"><a href="service-details.html">E-Commerce Development</a></h3>
-                                <p class="service-box_text">I develop robust e-commerce platforms designed for smooth transactions and seamless shopping experiences.</p>
-                                <!-- <a href="service-details.html" class="link-btn">Read More<i class="fas fa-arrow-right ms-2"></i></a> -->
-                                <div class="bg-shape"><img src="assets/img/bg/service_box_bg.png" alt="bg"></div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-lg-4">
-                        <div class="service-box">
-                            <div class="service-box_img"><img src="assets/img/normal/wordpress.webp" alt="WordPress Customization"></div>
-                            <div class="service-box_content">
-                                <div class="service-box_icon"><img src="assets/img/icon/service_box_4.svg" alt="WordPress Customization Icon"></div>
-                                <h3 class="box-title"><a href="service-details.html">WordPress Customization</a></h3>
-                                <p class="service-box_text">I provide custom WordPress development to build unique themes, plugins, and functionalities for your business.</p>
-                                <!-- <a href="service-details.html" class="link-btn">Read More<i class="fas fa-arrow-right ms-2"></i></a> -->
-                                <div class="bg-shape"><img src="assets/img/bg/service_box_bg.png" alt="bg"></div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-lg-4">
-                        <div class="service-box">
-                            <div class="service-box_img"><img src="assets/img/normal/API.avif" alt="API Integration"></div>
-                            <div class="service-box_content">
-                                <div class="service-box_icon"><img src="assets/img/icon/service_box_5.svg" alt="API Integration Icon"></div>
-                                <h3 class="box-title"><a href="service-details.html">API Integration</a></h3>
-                                <p class="service-box_text">I integrate third-party APIs to enhance your website’s functionality and improve user experience.</p>
-                                <!-- <a href="service-details.html" class="link-btn">Read More<i class="fas fa-arrow-right ms-2"></i></a> -->
-                                <div class="bg-shape"><img src="assets/img/bg/service_box_bg.png" alt="bg"></div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-lg-4">
-                        <div class="service-box">
-                            <div class="service-box_img"><img src="assets/img/normal/maintenance.jpg" alt="Maintenance & Optimization"></div>
-                            <div class="service-box_content">
-                                <div class="service-box_icon"><img src="assets/img/icon/service_box_1.svg" alt="Maintenance & Optimization Icon"></div>
-                                <h3 class="box-title"><a href="service-details.html">Maintenance & Optimization</a></h3>
-                                <p class="service-box_text">I ensure your website performs at its best through ongoing maintenance, optimization, and troubleshooting.</p>
-                                <!-- <a href="service-details.html" class="link-btn">Read More<i class="fas fa-arrow-right ms-2"></i></a> -->
-                                <div class="bg-shape"><img src="assets/img/bg/service_box_bg.png" alt="bg"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+      <div class="stack">
+        <!-- Web -->
+        <article class="svc svc--web" aria-labelledby="svc-web">
+          <div class="svc__inner">
+            <div class="svc__text">
+              <span class="svc__no">L/01</span>
+              <h3 id="svc-web">Website<br>Development</h3>
+              <p>Marketing sites, platforms and web apps that load fast, rank well and feel crafted. Built on modern frameworks and headless CMSs your team will actually enjoy using.</p>
+              <ul class="tags">
+                <li>Next.js &amp; Astro</li><li>Headless CMS</li><li>E-commerce</li><li>Web apps</li><li>Core Web Vitals</li>
+              </ul>
             </div>
-        </div>
+            <div class="svc__visual" aria-hidden="true">
+              <div class="v-web">
+                <div class="v-web__bar"><i></i><i></i><i></i></div>
+                <div class="v-web__body">
+                  <div class="v-web__hero"><span></span><span></span></div>
+                  <div class="v-web__cols"><span></span><span></span><span></span></div>
+                </div>
+                <div class="v-web__score"><b>100</b><small>Performance</small></div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Mobile -->
+        <article class="svc svc--app" aria-labelledby="svc-app">
+          <div class="svc__inner">
+            <div class="svc__text">
+              <span class="svc__no">L/02</span>
+              <h3 id="svc-app">Mobile App<br>Development</h3>
+              <p>Native and cross-platform apps for iOS and Android. From product strategy and UX to App Store launch, analytics and the release train that keeps it improving.</p>
+              <ul class="tags">
+                <li>Swift &amp; Kotlin</li><li>React Native</li><li>Flutter</li><li>Offline-first</li><li>Store launch</li>
+              </ul>
+            </div>
+            <div class="svc__visual" aria-hidden="true">
+              <div class="v-app">
+                <div class="v-app__phone v-app__phone--back"></div>
+                <div class="v-app__phone v-app__phone--front">
+                  <div class="v-app__screen">
+                    <div class="v-app__feed">
+                      <span class="c1"></span><span class="c2"></span><span class="c3"></span><span class="c1"></span><span class="c2"></span><span class="c3"></span>
+                    </div>
+                  </div>
+                </div>
+                <div class="v-app__badge">iOS · Android</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Infra -->
+        <article class="svc svc--infra" aria-labelledby="svc-infra">
+          <div class="svc__inner">
+            <div class="svc__text">
+              <span class="svc__no">L/03</span>
+              <h3 id="svc-infra">Server &amp;<br>Infrastructure</h3>
+              <p>Cloud architecture, CI/CD, observability and 24/7 operations. We design infrastructure as code, cut your cloud bill and keep everything running while you sleep.</p>
+              <ul class="tags">
+                <li>AWS · GCP · Azure</li><li>Kubernetes</li><li>Terraform</li><li>Monitoring</li><li>24/7 SRE</li>
+              </ul>
+            </div>
+            <div class="svc__visual" aria-hidden="true">
+              <svg class="v-infra" viewBox="0 0 400 400">
+                <g class="v-infra__links">
+                  <path d="M200 200 L90 100"/><path d="M200 200 L320 90"/><path d="M200 200 L330 290"/>
+                  <path d="M200 200 L80 300"/><path d="M90 100 L320 90"/><path d="M80 300 L330 290"/>
+                  <path d="M200 200 L200 40"/><path d="M200 200 L200 360"/>
+                </g>
+                <g class="v-infra__packets">
+                  <circle r="4"><animateMotion dur="2.4s" repeatCount="indefinite" path="M200 200 L90 100"/></circle>
+                  <circle r="4"><animateMotion dur="3s" repeatCount="indefinite" path="M200 200 L330 290"/></circle>
+                  <circle r="4"><animateMotion dur="2s" repeatCount="indefinite" path="M80 300 L200 200"/></circle>
+                  <circle r="4"><animateMotion dur="2.7s" repeatCount="indefinite" path="M320 90 L200 200"/></circle>
+                  <circle r="4"><animateMotion dur="3.4s" repeatCount="indefinite" path="M200 40 L200 360"/></circle>
+                </g>
+                <g class="v-infra__nodes">
+                  <circle cx="200" cy="200" r="34" class="core"/>
+                  <circle cx="90" cy="100" r="16"/><circle cx="320" cy="90" r="16"/>
+                  <circle cx="330" cy="290" r="16"/><circle cx="80" cy="300" r="16"/>
+                  <circle cx="200" cy="40" r="10"/><circle cx="200" cy="360" r="10"/>
+                </g>
+                <text x="200" y="205" text-anchor="middle">k8s</text>
+              </svg>
+            </div>
+          </div>
+        </article>
+      </div>
     </section>
 
-    <!-- FOOTER -->
-    <footer class="footer-wrapper footer-layout2" data-bg-src="assets/img/bg/footer_bg_1.jpg">
-        <div class="widget-area">
-            <div class="container">
-                <div class="row justify-content-between">
-                    <div class="col-md-6 col-xxl-3 col-xl-4">
-                        <div class="widget footer-widget">
-                            <div class="th-widget-about">
-                                <div class="about-logo">
-                                    <div class="header-logo mt-mobile-logo">
-                                        <a class="icon-masking" href="#hero"></a>
-                                    </div>
-                                </div>
-                                <p class="about-text">Hi, I’m Fransisko — a passionate web developer who crafts clean, efficient, and modern web solutions. Let’s build something great together.</p>
-                                <div class="th-social">
-                                    <a href="https://github.com/fransisko123"><i class="fab fa-github"></i></a>
-                                    <a href="https://www.linkedin.com/in/fransisko-saverio-668525211/"><i class="fab fa-linkedin-in"></i></a>
-                                    <a href="mailto:fransisko21200saverio@gmail.com"><i class="fa-solid fa-envelope"></i></a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-xl-auto">
-                        <div class="widget widget_nav_menu footer-widget">
-                            <h3 class="widget_title">Quick Links</h3>
-                            <div class="menu-all-pages-container">
-                                <ul class="menu">
-                                    <li><a href="#hero">Home</a></li>
-                                    <li><a href="#about-sec">About Me</a></li>
-                                    <li><a href="#skill-sec">Skills</a></li>
-                                    <li><a href="#service-sec">Service</a></li>
-                                    <li><a href="assets/cv.pdf" target="_blank">Download CV</a></li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-xl-auto">
-                        <div class="widget footer-widget">
-                            <h3 class="widget_title">Contact Info</h3>
-                            <div class="th-widget-contact">
-                                <div class="contact-feature">
-                                    <div class="icon-btn"><i class="fa-solid fa-phone"></i></div>
-                                    <div class="media-body">
-                                        <a href="tel:+6281234567890" class="contact-feature_link" target="_blank">WhatsApp</a>
-                                    </div>
-                                </div>
-                                <div class="contact-feature">
-                                    <div class="icon-btn"><i class="fa-solid fa-envelope"></i></div>
-                                    <div class="media-body">
-                                        <!-- <p class="contact-feature_label">Email</p> -->
-                                        <a href="mailto:fransisko21200saverio@gmail.com" class="contact-feature_link"  target="_blank">Email</a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <!-- ============ WORK ============ -->
+    <section class="work" id="work" aria-labelledby="work-title" data-theme="dark">
+      <div class="work__pin">
+        <header class="work__head wrap">
+          <p class="eyebrow"><span class="idx">03</span> Selected work</p>
+          <h2 class="display work__title" id="work-title">Work that<br><em>moves</em> people.</h2>
+        </header>
+
+        <div class="work__track" role="list">
+          <article class="project" role="listitem" data-cursor="View case">
+            <a href="#contact" class="project__link">
+              <div class="project__media"><div class="project__img pj-1"><span class="pj-1__sun"></span><span class="pj-1__ridge"></span><span class="pj-1__ridge pj-1__ridge--b"></span></div></div>
+              <div class="project__info">
+                <span class="project__no">01</span>
+                <h3>Northwind Air</h3>
+                <p>Booking platform · Web · Infra</p>
+              </div>
+            </a>
+          </article>
+          <article class="project" role="listitem" data-cursor="View case">
+            <a href="#contact" class="project__link">
+              <div class="project__media"><div class="project__img pj-2"><span class="pj-2__card"></span><span class="pj-2__card pj-2__card--b"></span><span class="pj-2__card pj-2__card--c"></span></div></div>
+              <div class="project__info">
+                <span class="project__no">02</span>
+                <h3>Ledgerly</h3>
+                <p>Fintech app · iOS · Android</p>
+              </div>
+            </a>
+          </article>
+          <article class="project" role="listitem" data-cursor="View case">
+            <a href="#contact" class="project__link">
+              <div class="project__media"><div class="project__img pj-3"><span class="pj-3__grid"></span><span class="pj-3__blob"></span></div></div>
+              <div class="project__info">
+                <span class="project__no">03</span>
+                <h3>Atlas Health</h3>
+                <p>Patient portal · Web · HIPAA cloud</p>
+              </div>
+            </a>
+          </article>
+          <article class="project" role="listitem" data-cursor="View case">
+            <a href="#contact" class="project__link">
+              <div class="project__media"><div class="project__img pj-4"><span class="pj-4__type">Ø</span></div></div>
+              <div class="project__info">
+                <span class="project__no">04</span>
+                <h3>Oslo Records</h3>
+                <p>Streaming app · Web · Mobile</p>
+              </div>
+            </a>
+          </article>
+          <article class="project" role="listitem" data-cursor="View case">
+            <a href="#contact" class="project__link">
+              <div class="project__media"><div class="project__img pj-5"><span class="pj-5__rack"></span><span class="pj-5__rack"></span><span class="pj-5__rack"></span><span class="pj-5__rack"></span></div></div>
+              <div class="project__info">
+                <span class="project__no">05</span>
+                <h3>Kernel Logistics</h3>
+                <p>Cloud migration · Kubernetes</p>
+              </div>
+            </a>
+          </article>
+          <div class="work__end" role="listitem">
+            <p>Your project<br>could be<br><em>next.</em></p>
+            <a href="#contact" class="pill pill--outline" data-magnetic><span class="pill__text" data-text="Let's talk">Let's talk</span></a>
+          </div>
         </div>
 
-        <div class="copyright-wrap bg-theme">
-            <div class="container">
-                <div class="custom-footer">
-                    <p class="copyright-text">© 2025 Fransisko. All Rights Reserved.</p>
-                </div>
-            </div>
+        <div class="work__progress" aria-hidden="true"><span></span></div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="process" id="process" aria-labelledby="process-title" data-theme="light">
+      <header class="process__head wrap">
+        <p class="eyebrow"><span class="idx">04</span> How we work</p>
+        <h2 class="display process__title" id="process-title">
+          <span class="line"><span class="line__in" data-split>From napkin</span></span>
+          <span class="line"><span class="line__in" data-split>sketch to <em>production.</em></span></span>
+        </h2>
+      </header>
+
+      <ol class="timeline wrap">
+        <li class="timeline__rail" aria-hidden="true"><span class="timeline__fill"></span></li>
+
+        <li class="step">
+          <span class="step__num" aria-hidden="true">01</span>
+          <div class="step__body">
+            <span class="step__when">Week 1–2</span>
+            <h3>Discover</h3>
+            <p>Workshops, user interviews and a technical audit. We map goals, risks and the shortest path to value, then put a fixed scope and budget on it.</p>
+          </div>
+        </li>
+        <li class="step">
+          <span class="step__num" aria-hidden="true">02</span>
+          <div class="step__body">
+            <span class="step__when">Week 2–5</span>
+            <h3>Design</h3>
+            <p>Wireframes become high-fidelity prototypes you can click and test. A design system is created alongside, so the product stays consistent as it grows.</p>
+          </div>
+        </li>
+        <li class="step step--code">
+          <span class="step__num" aria-hidden="true">03</span>
+          <div class="step__body">
+            <span class="step__when">Week 5–12</span>
+            <h3>Build</h3>
+            <p>Two-week sprints with a live demo at the end of each. Typed code, automated tests and preview environments for every pull request.</p>
+            <figure class="codecard" aria-label="Example sprint file">
+              <figcaption>sprint-04.ts</figcaption>
+              <pre><code><span class="ln">1</span><b>export const</b> sprint = {
+<span class="ln">2</span>  shipped: [<s>'checkout'</s>, <s>'push-notifs'</s>],
+<span class="ln">3</span>  tests: <u>412</u>,
+<span class="ln">4</span>  coffee: <u>Infinity</u>,
+<span class="ln">5</span>};
+<span class="ln">6</span><i>// demo on Friday, as always</i></code></pre>
+            </figure>
+          </div>
+        </li>
+        <li class="step">
+          <span class="step__num" aria-hidden="true">04</span>
+          <div class="step__body">
+            <span class="step__when">Launch day</span>
+            <h3>Launch</h3>
+            <p>Load-tested infrastructure, staged rollouts and store submissions handled for you. Launch day should be boring, and ours are.</p>
+          </div>
+        </li>
+        <li class="step">
+          <span class="step__num" aria-hidden="true">05</span>
+          <div class="step__body">
+            <span class="step__when">Ongoing</span>
+            <h3>Evolve</h3>
+            <p>Monitoring, SRE on call, analytics and a steady release rhythm. We stay as your product team for as long as you need us.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact" aria-labelledby="contact-title" data-theme="violet">
+      <div class="contact__band" aria-hidden="true">
+        <div class="marquee marquee--big" data-marquee data-direction="-1">
+          <div class="marquee__track">
+            <span>Let's build it</span><i>✺</i><span>Let's build it</span><i>✺</i><span>Let's build it</span><i>✺</i>
+          </div>
         </div>
-    </footer>
+      </div>
 
+      <div class="contact__main wrap">
+        <p class="eyebrow"><span class="idx">05</span> Contact</p>
+        <h2 class="contact__title" id="contact-title">
+          <span class="line"><span class="line__in" data-split>Got an idea?</span></span>
+          <span class="line"><span class="line__in" data-split>Let's make it <em>real.</em></span></span>
+        </h2>
 
-    <div class="scroll-top">
-        <svg class="progress-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
-            <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" style="transition: stroke-dashoffset 10ms linear 0s; stroke-dasharray: 307.919, 307.919; stroke-dashoffset: 307.919;"></path>
-        </svg>
-    </div>
-    <script src="assets/js/vendor/jquery-3.7.1.min.js"></script>
-    <script src="assets/js/swiper-bundle.min.js"></script>
-    <script src="assets/js/bootstrap.min.js"></script>
-    <script src="assets/js/jquery.magnific-popup.min.js"></script>
-    <script src="assets/js/jquery.counterup.min.js"></script>
-    <script src="assets/js/circle-progress.js"></script>
-    <script src="assets/js/jquery-ui.min.js"></script>
-    <script src="assets/js/imagesloaded.pkgd.min.js"></script>
-    <script src="assets/js/isotope.pkgd.min.js"></script>
-    <script src="assets/js/tilt.jquery.min.js"></script>
-    <script src="assets/js/gsap.min.js"></script>
-    <script src="assets/js/ScrollTrigger.min.js"></script>
-    <script src="assets/js/smooth-scroll.js"></script>
-    <script src="assets/js/particles.min.js"></script>
-    <script src="assets/js/particles-config.js"></script>
-    <script src="assets/js/main.js"></script>
+        <div class="contact__row">
+          <a href="mailto:hello@stratum.studio" class="contact__mail" data-magnetic data-cursor="Write us">
+            hello@stratum.studio
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg>
+          </a>
+          <a href="mailto:hello@stratum.studio?subject=New%20project" class="big-btn" data-magnetic>
+            <span class="big-btn__fill" aria-hidden="true"></span>
+            <span class="big-btn__text">Start a project</span>
+          </a>
+        </div>
+
+        <div class="contact__info">
+          <div>
+            <h3>Studio</h3>
+            <address>Rua do Ouro 120<br>1100-063 Lisbon, Portugal</address>
+          </div>
+          <div>
+            <h3>New business</h3>
+            <p><a href="tel:+351210000000">+351 210 000 000</a><br><a href="mailto:hello@stratum.studio">hello@stratum.studio</a></p>
+          </div>
+          <div>
+            <h3>Elsewhere</h3>
+            <ul class="socials">
+              <li><a href="#" data-magnetic>LinkedIn</a></li>
+              <li><a href="#" data-magnetic>Dribbble</a></li>
+              <li><a href="#" data-magnetic>GitHub</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Response time</h3>
+            <p>Within one business day.<br><span class="live"><span class="dot"></span> Currently booking Q2 2027</span></p>
+          </div>
+        </div>
+      </div>
+
+      <footer class="footer">
+        <p class="footer__word" aria-hidden="true"><span>S</span><span>t</span><span>r</span><span>a</span><span>t</span><span>u</span><span>m</span></p>
+        <div class="footer__bar wrap">
+          <p>© <span data-year>2026</span> Stratum Studio</p>
+          <p>Built in layers, in Lisbon.</p>
+          <a href="#top" data-magnetic>Back to top ↑</a>
+        </div>
+      </footer>
+    </section>
+  </main>
+
+  <script src="assets/vendor/gsap.min.js" defer></script>
+  <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="assets/vendor/lenis.min.js" defer></script>
+  <script src="assets/js/sky.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
 </body>
 </html>
